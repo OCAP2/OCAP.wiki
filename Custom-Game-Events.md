@@ -1,3 +1,9 @@
+> \-----------------------------------------------------------------------------
+>
+> 🚧 Warning: This page is under construction and has incomplete information!
+>
+> \-----------------------------------------------------------------------------
+
 OCAP2 supports the addition of calls to integrated functions that will add custom events to the Events feed during playback, alongside kills/connection events.
 
 To record a custom event, we use a CBA server event handler containing a Type along with a Message.
