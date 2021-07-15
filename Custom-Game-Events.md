@@ -47,7 +47,7 @@ Event to show a captured objective, e.g. a flag, vehicle or sector
 - [color](#color) (optional, default: `""`), objective color
 - [position](https://community.bistudio.com/wiki/getPosATL) (optional, default: `nil`), objective position (needed to show the location on the map)
 
-[Result image x 2 as examples]
+![event preview](https://raw.githubusercontent.com/OCAP2/web/main/docs/customevent_captured.gif "Preview")
 
 ## Terminal hacking
 
