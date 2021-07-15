@@ -14,10 +14,42 @@ To record a custom event, we use a CBA server event handler containing a Type al
 
 ---
 
+# Special variables
+
+## color
+type string
+
+This can be either a side like "WEST", "EAST" (from `str side _unit`) or a hex code like `#a2b3c4`
+
+# Game types
+
+## Capture the flag
+
+### Flag captured (`capturedFlag`)
+Introduced in v1.0.0, **deprecated**
+
 A special event type can be used in Capture the Flag matches to indicate when someone picks it up or drops it.
 ```sqf
 ["ocap_handleCustomEvent", ["capturedFlag", [name _unit, playerSide _unit, flagSide]] call CBA_fnc_serverEvent;
 ```
 > Needs updated w/ new coloration system in 1.0.0
+
+[Result image x 2 as examples]
+
+## Terminal hacking
+
+### Started terminal hack (`terminalHackStarted`)
+Introduced in v1.1.0
+
+Event to show a terminal hack has started.
+
+Variables:
+- string, unit name
+- color (optional, default: `""`), unit color
+- color (optional, default: `""`), terminal icon color
+- string (optional, default: `""`), terminal identifier (needed for `terminalHackCanceled` or `TBD`)
+- position (optional, default: `nil`), terminal position (needed to show the "active hack" location on the map)
+- number (optional, default: `0`), count down until hack will be completed, if position is present the marker on the map will disappear once it ran out.
+
 
 [Result image x 2 as examples]
