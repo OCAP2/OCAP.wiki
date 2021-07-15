@@ -51,5 +51,17 @@ Variables:
 - [position](https://community.bistudio.com/wiki/getPosATL) (optional, default: `nil`), terminal position (needed to show the "active hack" location on the map)
 - [number](https://community.bistudio.com/wiki/Number) (optional, default: `0`), count down until hack will be completed, if position is present the marker on the map will disappear once it ran out.
 
+[Result image x 2 as examples]
+
+### Started terminal hack (`terminalHackUpdate`)
+Introduced in v1.1.0
+
+Event to update the previous `terminalHackStarted` event
+
+Variables:
+- [string](https://community.bistudio.com/wiki/String), unit name
+- [color](#color) (optional, default: `""`), unit color
+- [color](#color) (optional, default: `""`), terminal icon color
+- [string](https://community.bistudio.com/wiki/String), terminal identifier (needed to control `terminalHackStarted`)
 
 [Result image x 2 as examples]
