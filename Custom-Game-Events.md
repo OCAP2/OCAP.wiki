@@ -43,7 +43,7 @@ Introduced in v1.1.0
 
 Event to show a terminal hack has started.
 
-Variables:
+**Variables**:
 - [string](https://community.bistudio.com/wiki/String), unit name
 - [color](#color) (optional, default: `""`), unit color
 - [color](#color) (optional, default: `""`), terminal icon color
@@ -58,7 +58,7 @@ Introduced in v1.1.0
 
 Event to update the previous `terminalHackStarted` event
 
-Variables:
+**Variables**:
 - [string](https://community.bistudio.com/wiki/String), unit name
 - [color](#color) (optional, default: `""`), unit color
 - [color](#color) (optional, default: `""`), terminal icon color
