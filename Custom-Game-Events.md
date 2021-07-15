@@ -19,7 +19,7 @@ To record a custom event, we use a CBA server event handler containing a Type al
 ## color
 type string
 
-This can be either a side like "WEST", "EAST" (from `str side _unit`) or a hex code like `#a2b3c4`
+This can be either a side like "WEST", "EAST" (from [`str side _unit`](https://community.bistudio.com/wiki/side)) or a hex code like `#a2b3c4`
 
 # Game types
 
@@ -44,12 +44,12 @@ Introduced in v1.1.0
 Event to show a terminal hack has started.
 
 Variables:
-- string, unit name
+- [string](https://community.bistudio.com/wiki/String), unit name
 - color (optional, default: `""`), unit color
 - color (optional, default: `""`), terminal icon color
-- string (optional, default: `""`), terminal identifier (needed for `terminalHackCanceled` or `TBD`)
-- position (optional, default: `nil`), terminal position (needed to show the "active hack" location on the map)
-- number (optional, default: `0`), count down until hack will be completed, if position is present the marker on the map will disappear once it ran out.
+- [string](https://community.bistudio.com/wiki/String) (optional, default: `""`), terminal identifier (needed for `terminalHackCanceled` or `TBD`)
+- [position](https://community.bistudio.com/wiki/getPosATL) (optional, default: `nil`), terminal position (needed to show the "active hack" location on the map)
+- [number](https://community.bistudio.com/wiki/Number) (optional, default: `0`), count down until hack will be completed, if position is present the marker on the map will disappear once it ran out.
 
 
 [Result image x 2 as examples]
