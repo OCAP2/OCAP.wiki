@@ -53,7 +53,7 @@ Variables:
 
 [Result image x 2 as examples]
 
-### Started terminal hack (`terminalHackUpdate`)
+### Update terminal hack (`terminalHackUpdate`)
 Introduced in v1.1.0
 
 Event to update the previous `terminalHackStarted` event
@@ -63,5 +63,6 @@ Variables:
 - [color](#color) (optional, default: `""`), unit color
 - [color](#color) (optional, default: `""`), terminal icon color
 - [string](https://community.bistudio.com/wiki/String), terminal identifier (needed to control `terminalHackStarted`)
+- [string](https://community.bistudio.com/wiki/String), state (`"interrupted"` to stop it and mark it as failed)
 
 [Result image x 2 as examples]
