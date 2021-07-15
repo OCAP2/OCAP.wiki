@@ -23,16 +23,29 @@ This can be either a side like "WEST", "EAST" (from [`str side _unit`](https://c
 
 # Game types
 
-## Capture the flag
+## Objective Capture
 
-### Flag captured (`capturedFlag`)
-Introduced in v1.0.0, **deprecated**
+### Captured (`captured`)
+Introduced in v1.1.0, 🚧 Work in Progress
 
-A special event type can be used in Capture the Flag matches to indicate when someone picks it up or drops it.
+Event to show a captured objective, e.g. a flag, vehicle or sector
+
 ```sqf
-["ocap_handleCustomEvent", ["capturedFlag", [name _unit, playerSide _unit, flagSide]] call CBA_fnc_serverEvent;
+["ocap_handleCustomEvent", ["captured", [
+    "flag",
+    name _unit,
+    str side group _unit,
+    "#a2b3c4",
+    getPosATL _flag
+]]] call CBA_fnc_serverEvent;
 ```
-> Needs updated w/ new coloration system in 1.0.0
+
+**Variables**:
+- [string](https://community.bistudio.com/wiki/String), objective type (this will define the text & icon, values: `flag`)
+- [string](https://community.bistudio.com/wiki/String), unit name
+- [color](#color) (optional, default: `""`), unit color (the pulse animation color is defined by this too)
+- [color](#color) (optional, default: `""`), objective color
+- [position](https://community.bistudio.com/wiki/getPosATL) (optional, default: `nil`), objective position (needed to show the location on the map)
 
 [Result image x 2 as examples]
 
