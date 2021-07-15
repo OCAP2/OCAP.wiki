@@ -17,7 +17,7 @@ To record a custom event, we use a CBA server event handler containing a Type al
 # Special variables
 
 ## color
-type string
+type of [string](https://community.bistudio.com/wiki/String)
 
 This can be either a side like "WEST", "EAST" (from [`str side _unit`](https://community.bistudio.com/wiki/side)) or a hex code like `#a2b3c4`
 
