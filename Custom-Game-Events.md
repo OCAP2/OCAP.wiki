@@ -45,8 +45,8 @@ Event to show a terminal hack has started.
 
 Variables:
 - [string](https://community.bistudio.com/wiki/String), unit name
-- color (optional, default: `""`), unit color
-- color (optional, default: `""`), terminal icon color
+- [color](#color) (optional, default: `""`), unit color
+- [color](#color) (optional, default: `""`), terminal icon color
 - [string](https://community.bistudio.com/wiki/String) (optional, default: `""`), terminal identifier (needed for `terminalHackCanceled` or `TBD`)
 - [position](https://community.bistudio.com/wiki/getPosATL) (optional, default: `nil`), terminal position (needed to show the "active hack" location on the map)
 - [number](https://community.bistudio.com/wiki/Number) (optional, default: `0`), count down until hack will be completed, if position is present the marker on the map will disappear once it ran out.
