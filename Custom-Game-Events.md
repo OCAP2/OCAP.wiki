@@ -26,7 +26,7 @@ This can be either a side like "WEST", "EAST" (from [`str side _unit`](https://c
 ## Objective Capture
 
 ### Captured (`captured`)
-Introduced in v1.1.0, 🚧 Work in Progress
+Introduced in v1.1.0
 
 Event to show a captured objective, e.g. a flag, vehicle or sector
 
