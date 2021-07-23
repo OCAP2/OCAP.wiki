@@ -52,7 +52,7 @@ Event to show a captured objective, e.g. a flag, vehicle or sector
 ## Terminal hacking
 
 ### Started terminal hack (`terminalHackStarted`)
-Introduced in v1.1.0, 🚧 Work in Progress
+Introduced in v1.2.0, 🚧 Work in Progress
 
 Event to show a terminal hack has started.
 
@@ -67,7 +67,7 @@ Event to show a terminal hack has started.
 [Result image x 2 as examples]
 
 ### Update terminal hack (`terminalHackUpdate`)
-Introduced in v1.1.0, 🚧 Work in Progress
+Introduced in v1.2.0, 🚧 Work in Progress
 
 Event to update the previous `terminalHackStarted` event
 
