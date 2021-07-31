@@ -9,3 +9,4 @@ Markers created in the following mods should render properly during playback.
 - [Nato Markers+](https://steamcommunity.com/sharedfiles/filedetails/?id=1340701737)
 - [Soviet Map Markers](https://steamcommunity.com/sharedfiles/filedetails/?id=2074169258)
 - [CUP Maps](https://steamcommunity.com/sharedfiles/filedetails/?id=583544987)
+- [3CB Factions](https://steamcommunity.com/workshop/filedetails/?id=1673456286)
